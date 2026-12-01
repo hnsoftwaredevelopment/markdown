@@ -59,3 +59,5 @@ Met de fix (T2): herhaal stap 4 t/m 10, maar start bij stap 6 `C:\Git\Vasim-BT1-
 ## Conclusie
 
 T1 is in 4 cycli niet gereproduceerd. T2 (herstart zonder Launcher, VASIM met fix) en T3 (verse start via de Launcher, VASIM rc met fix) laten zien dat het materiaal na de detectie op de juiste X blijft en voor de zaag stopt. De fix verstoort het normale transport niet. In overleg (2026-11-20) zijn T2 en T3 voldoende; geen extra T1-poging.
+
+Afronding 2026-12-01: resultaat als Engels comment op BT1-2291 gezet. Opgeruimd: databases `MC_20250031_V631`, `PD_20250031_V631` en `VACAM_20250031`, de baseline-worktree `C:\Git\Vasim-BT1-2291` en de lokale backupkopieën (`C:\Temp\Customers\2025\20250031 V631 Maksim d.o.o`, `C:\Temp\Customers\_jira\BT1-2291`).
