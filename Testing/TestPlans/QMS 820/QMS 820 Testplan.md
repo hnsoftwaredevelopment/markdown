@@ -212,10 +212,43 @@ Volgorde: eerst I en R (snel beeld of de standaardinstelling de klantproblemen o
 | 4 | SWMS-11375: de freesbewerkingen van product 9 en 10 vallen af en de laatste 10 producten (300 mm) worden handmatig gezaagd. Nagaan of dit zonder de PR (zonder EF) ook zo was en of de operator het ziet | V631 | BT1-2440 | - | vraag | open |
 | 5 | Foutmelding bij een onmogelijke take over is veranderd ("The measure roll units can't take over the material where the plan needs it."); support kent de oude tekst | alle | BT1-2443 | - | laag | open |
 | 6 | Helptekst "Operation sorting" past niet in het beschrijvingsvak van het eigenschappenvenster | alle | BT1-2442 | - | laag | open |
-| 7 | Bewerkingen die de fallback verwijdert zijn voor de operator onzichtbaar: geen melding, geen markering in de lijst of database; de log noemt alleen het aantal, niet welke. Voorbeeld SWMS-11058: DU2-freesbewerking van het vierde stuk valt weg. Het stuk komt zonder die bewerking van de machine. | V633 (alle) | BT1-2440/2443 | - | hoog (product mist een bewerking zonder dat iemand het ziet) | gemeld in Jira 27-11 (BT1-2432, commentaar 455502), wacht op Wiebren |
-| 8 | Minimize doet de kopsnede eerst: het materiaal gaat naar de zaag (x 2800) en daarna terug naar het begin. Bij een los stuk geeft dat 1 reversal en 2300 tot 2550 mm extra verplaatsing ten opzichte van Default (P01: 8450 tegen 5900 mm, P03: 7950 tegen 5650 mm; 26-11 ook bij P10L). Met DwF speelt dit alleen als Default faalt. | V631 met zaag (Overhalla) | BT1-2437 | - | laag | gemeld in Jira 27-11 (BT1-2432, commentaar 455502), wacht op Wiebren |
-| 9 | Overbodige take-over-paren met Default: bij SWMS-10455 neemt MRU 1 over bij 5942,5 en geeft het materiaal bij 5974,5 direct terug aan MRU 2, zonder bewerking ertussen; hetzelfde bij 6045,2 en 6077,2. De baseline 4.11.36.1 doet daar één take over naar MRU 1 (5887,5), boort bij 6001,9 en neemt bij 6132,2 over naar MRU 2. Bewerkingen gelijk, 2 take overs extra (tijd, klemacties). Lijsten in `C:\Temp\Customers\_jira\QMS820\R-SWMS-10455\`. | V633 (Staalbouw van den Brink) | BT1-2441 | - | middel | gemeld in Jira 27-11 (BT1-2432, commentaar 455502), wacht op Wiebren |
+| 7 | Bewerkingen die de fallback verwijdert zijn voor de operator onzichtbaar: geen melding, geen markering in de lijst of database; de log noemt alleen het aantal, niet welke. Voorbeeld SWMS-11058: DU2-freesbewerking van het vierde stuk valt weg. Het stuk komt zonder die bewerking van de machine. | V633 (alle) | BT1-2440/2443 | - | hoog (product mist een bewerking zonder dat iemand het ziet) | deels opgelost (hertest 02-12, 4.11.36.4): per verwijderde bewerking een notificatie met de bewerking erin; verdwijnt vanzelf, niet in de log, niet in de database (zie §10a) |
+| 8 | Minimize doet de kopsnede eerst: het materiaal gaat naar de zaag (x 2800) en daarna terug naar het begin. Bij een los stuk geeft dat 1 reversal en 2300 tot 2550 mm extra verplaatsing ten opzichte van Default (P01: 8450 tegen 5900 mm, P03: 7950 tegen 5650 mm; 26-11 ook bij P10L). Met DwF speelt dit alleen als Default faalt. | V631 met zaag (Overhalla) | BT1-2437 | - | laag | niet opgelost (hertest 02-12, 4.11.36.4): P03 Min nog steeds 1 reversal, 7950 tegen 5650 mm |
+| 9 | Overbodige take-over-paren met Default: bij SWMS-10455 neemt MRU 1 over bij 5942,5 en geeft het materiaal bij 5974,5 direct terug aan MRU 2, zonder bewerking ertussen; hetzelfde bij 6045,2 en 6077,2. De baseline 4.11.36.1 doet daar één take over naar MRU 1 (5887,5), boort bij 6001,9 en neemt bij 6132,2 over naar MRU 2. Bewerkingen gelijk, 2 take overs extra (tijd, klemacties). Lijsten in `C:\Temp\Customers\_jira\QMS820\R-SWMS-10455\`. | V633 (Staalbouw van den Brink) | BT1-2441 | - | middel | niet opgelost (hertest 02-12, 4.11.36.4): Default-lijst regel voor regel gelijk aan 27-11, zelfde take-over-paren |
 | 2 | 4.11-instelling wijkt af van BT1-2442 (naam, waarden, standaard Default with fallback, Operator-niveau, fallback alleen bij take over not possible) | alle | BT1-2442/2443 | - | - | gesloten 25-11: bewuste keuze (Wiebren). Default gaat nu vaker fout; Default + fallback hoort in theorie altijd een lijst te geven en is daarom de standaard |
+
+## 10a. Hertest 2026-12-02 (VACAM 4.11.36.4)
+
+**Build:** PR #23387 is op 30-11 gemerged naar Release-4.11 (head `0d3eef3f`). Na `4ff3d030` is er geen aparte PR-installer meer gemaakt, dus getest met release **4.11.36.4**: die bevat alle PR-commits, plus alleen FAB-9836 (logging). Execution planner `1.148.32` (vrijgegeven versie, was `-x.7`). Nieuw sinds de vorige test: `3ca07e37` en `4ff3d030` (planner), `b999d7ce` (operator informeren), `1391b964` (instellingen verbergen zonder execution planner), `7dd91ab8` (null-implementatie Amada).
+
+**Werkwijze:** zoals op 26/27-11 (qms-run zonder TwinCAT, twee keer Play). Daarnaast keek een watcher elke 0,3 s in de VACAM-UI of er een notificatie verscheen. Lijsten en screenshots staan als `RT-4.11.36.4-*` in `C:\Temp\Customers\_jira\QMS820\R-*` en `P03-V631saw`.
+
+| Job / product | Instelling | Vorige test (e7a8685d) | Hertest 4.11.36.4 | Notificaties |
+|---|---|---|---|---|
+| SWMS-11058 (V633) | DwF | poging 1 faalt, fallback, 1/33 verwijderd | **poging 1 slaagt**, 1/33 verwijderd, lijst regel voor regel gelijk | 1: OuterContourOperation X 3993,4, Y 30, DU2 |
+| SWMS-11375 (V631) | DwF | poging 1 faalt, fallback, 2/100 verwijderd | ongewijzigd: poging 1 faalt, fallback, 2/100, lijst gelijk | 2: Mill 48×18 op X 2793,0 en 3095,7, DU2 |
+| SWMS-10421 (V633) | DwF | fallback, 5/108 verwijderd | **poging 1 slaagt**, 5/108 verwijderd, lijst gelijk | 5 (3 zichtbaar + "+2 more notifications"): gaten Ø1 9/16", DU2 |
+| SWMS-10635 (V633) | DwF | fallback, 4/108 verwijderd | **poging 1 slaagt**, 3/108 verwijderd; het gat op X 11435,1 (DU2) wordt nu wel gemaakt | 3: gaten Ø1 9/16", DU2 |
+| SWMS-10455 (V633) | Default | 5 take overs, 2 overbodige paren | regel voor regel gelijk (take overs 801, 5942,5/5974,5, 6045,2/6077,2) | geen |
+| SWMS-10455 (V633) | DwF | gelijk aan Default | gelijk aan Default (F-01 nog steeds geslaagd) | geen |
+| P03 (V631 Overhalla) | Min | 1 reversal, 7950 mm, take over 5316 | ongewijzigd | geen |
+| P03 (V631 Overhalla) | Default | 0 reversals, 5650 mm, take over 696 | ongewijzigd | geen |
+
+**Bevinding 7, deels opgelost.** De operator krijgt nu per verwijderde bewerking een notificatie rechtsonder ("An operation was deemed undoable and will not be executed: ...", met type, X, Y en drilling unit). Wat er nog ontbreekt:
+- de notificatie verdwijnt na een paar seconden vanzelf (`autoHide`); wie op dat moment niet kijkt, mist hem;
+- de tekst staat niet in de VACAM-log, dus support kan het achteraf niet zien; de log noemt alleen het aantal;
+- de bewerking houdt status 0 in de database (SWMS-11058: alle 30 bewerkingen status 0);
+- de cycle-lijst en de tekening tonen geen markering.
+
+**Nieuw gedrag.** Met planner 1.148.32 slaagt Default bij SWMS-11058, -10421 en -10635 al bij poging 1, en verwijdert Default daarbij zelf bewerkingen. Op 27-11 gebeurde dat alleen in de fallback. Het verwijderen gebeurt dus nu ook met de instelling Default; de notificatie verschijnt in beide gevallen. Bij SWMS-11375 is de fallback nog wel nodig.
+
+**Bevinding 8 en 9:** niet opgelost; geen commit sinds 27-11 gaat erover.
+
+**Testdata:** voor SWMS-11375 zijn de Overhalla-databases opnieuw uit de klantbackup gezet, want op de infeed stond testproduct P03. De versie met de NC1-testproducten staat in `C:\Temp\QMS820\db-backup-2026-12-02\` (SQL-backups, `COPY_ONLY`).
+
+**Gemeld:** Jira BT1-2432, commentaar 456575 (02-12).
+
+**Niet hertest:** I-03 (instellingen verborgen zonder execution planner, `1391b964`), en P01 voor bevinding 8 (P03 laat hetzelfde patroon zien).
 
 ## 11. Afronding
 

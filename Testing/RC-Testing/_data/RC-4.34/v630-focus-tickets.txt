@@ -1,0 +1,53 @@
+BT1-1668                   2 OPVIEW+TRANSPORT       BT1-1668 Document IStartTransportMovementSpeedFeature
+BT1-1965                   1 OPVIEW                 BT1-1965 The MaterialModel is now added to the builder regardless of safety.Meas
+BT1-2020                   1 TRANSPORT              BT1-2020 Show PLC LED status on F12 overlay buttons
+BT1-2269                   1 TRANSPORT              BT1-2269 Execute the V912 profile scan between the detect front and end commands
+BT1-2308                   7 TRANSPORT              BT1-2308 STweep formatting
+BT1-2316                   2 TRANSPORT              BT1-2316 STweep formatting
+BT1-2326                  14 OPVIEW+TRANSPORT       BT1-2326 processed last review
+BT1-2399                  13 TRANSPORT              BT1-2399 STweep formatting
+BT1-2401                   4 OPVIEW+TRANSPORT       BT1-2401 Keep stop truck safety distance free in manual and simple saw cycles
+BT2-3056                   1 OPVIEW                 BT2-3056 Replace several occurrences of Translator.GetStringLanguage by its Text
+BT2-3535                  24 OPVIEW+TRANSPORT       BT2-3535 Replace IContourPoint.Clone overload by constructor and initializer lis
+BT2-3585                   2 OPVIEW                 BT2-3585 bring back the delta inverse kinematics that JogKinematics needs
+BT2-3800                   8 OPVIEW+TRANSPORT       BT2-3800 move deferred cancellation functionality down to ProductionState so Can
+BT2-3889                  23 DRILLV2+TRANSPORT      BT2-3889 remove enums explicit numbering, add attributes and type
+BT2-3906                   2 OPVIEW                 BT2-3906 Remove generic clone interfaces, which makes usage untracable and make 
+BT2-3911                   5 TRANSPORT              BT2-3911 revert usage of KeepPieceInMachine flag to end production, delete buffe
+BT2-3914                   1 TRANSPORT              BT2-3914 Remove the Sawing and Shearing components that moved to Voortman.TcLib.
+BT2-3916                   2 TRANSPORT              BT2-3916 Update to latest pre release
+BT2-3916,BT2-3918,BT2-3921   1 TRANSPORT              BT2-3916 BT2-3918 BT2-3921 Remove V912Gripper, MovableConveyor and V912MaterialC
+BT2-3922                   1 TRANSPORT              BT2-3922 Remove Chuck, Trolley and MaterialPusher from Main Objects
+BT2-3924                   5 DRILLV2                BT2-3924 Reconnect Drill_V2/Machine to the restored CollisionModel API
+BT2-3927                   3 DRILLV2                BT2-3927 Pass -MAIN's system error flag to the ToolHandling library once
+BT2-3930                   1 TRANSPORT              BT2-3930 Remove the Measurement package from Main Objects
+BT2-3934                   3 DRILLV2                BT2-3934 Document the Drill_V2 zone cause range
+BT2-3935                  12 DRILLV2                BT2-3935 Qualify collision model constants with GVL_Drill_V2
+BT2-3936                   2 DRILLV2+TRANSPORT      BT2-3936 Remove Drill_V2 (moved to Drilling library)
+BT2-3940                   3 DRILLV2+TRANSPORT      BT2-3940 Apply formatting patch
+BT2-3948                   8 TRANSPORT              BT2-3948 Apply STweep formatting suggestion
+BT2-3949                  13 TRANSPORT              BT2-3949 Use OB_GetObjectID for MeasureUnit machine zone and vertical punch IDs
+BT2-3955                   2 OPVIEW+TRANSPORT       BT2-3955 Make SendCommandAsync accept ManualCommand only
+BT2-3986                   1 TRANSPORT              BT2-3986 Remove MA_GetProbeRadius and the ProbeRadius adapter properties
+BT2-3991                   3 TRANSPORT              BT2-3991 Pass the renamed DZ parameters and drop the forwarder comments
+BT2-3997                   1 TRANSPORT              BT2-3997 Removed pMeasureUnit
+BT2-4056                   4 OPVIEW+TRANSPORT       BT2-4056 Remove Section property and enum from MessageBuilder
+MCPL-3214                  3 DRILLV2+TRANSPORT      MCPL-3214 VACAM writes the zone units into FB_MachineZone.iUnit
+MCPL-3312                  1 TRANSPORT              MCPL-3312 Route operator-panel relays from TransportManager through FB_Machine
+MCPL-3313                  2 TRANSPORT              MCPL-3313 Keep the panel buttons on the TransportManager
+MCPL-3341                  1 TRANSPORT              MCPL-3341 Use the MaterialHandling 0.3.1 prerelease with the moved components
+MCPL-3352                  4 DRILLV2                MCPL-3352 Replace GVL_MotionErrors.cUnableToClaimXAxis with object-specific cons
+MCPL-3369                  4 TRANSPORT              MCPL-3369 STweep fixes
+SWMS-10925                 1 TRANSPORT              SWMS-10925 Add X-axis crash detection threshold for gripper V3 search material
+SWMS-11028                 1 DRILLV2                SWMS-11028 Exclude state DR2State_WaitForFunctionPrepareMZ from IsOperated to pr
+SWMS-11366                 3 DRILLV2                SWMS-11366 Remove KSEM(+) as drill type. Not supported anymore in develop.
+SWMS-11376                 1 OPVIEW                 SWMS-11376 Disable button if storing toolchange position S is not allowed
+SWMS-11485                 1 OPVIEW+TRANSPORT       SWMS-11485 Made outfeed position a configurable parameter
+SWMS-11501                 1 DRILLV2                SWMS-11501 Use GetActualPositionMotionTask for tool length measuring
+SWMS-11673                 1 OPVIEW                 SWMS-11673 Skip unnecessary rotate prompt when the machine has no work to do on 
+SWMS-11696                 2 DRILLV2                SWMS-11696 Rename ReleaseItpManager to StopAndReleaseItpManager
+SWMS-11819                 2 TRANSPORT              SWMS-11819 Clarify that an invalid outfeed position is only a default value
+SWMS-11845                 3 OPVIEW                 SWMS-11845 Give the round-hole pocket contouring size its own 50 mm lower bound
+SWMS-11861                 8 OPVIEW                 SWMS-11861 only update view state when actually starting cycle
+SWMS-12022                 1 OPVIEW                 SWMS-12022 Log when the cycle stop button is pressed
+SWMS-12073                 1 DRILLV2+OPVIEW         SWMS-12073 Skip empty tool positions when disabling a drill changer

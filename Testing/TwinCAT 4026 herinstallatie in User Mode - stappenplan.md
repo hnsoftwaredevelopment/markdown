@@ -1,7 +1,7 @@
 ---
 onderwerp: TwinCAT 4026 opnieuw installeren met alleen User Mode
 datum: 2026-12-01
-status: klaar om uit te voeren
+status: fase 1 t/m 4 klaar
 ---
 
 # TwinCAT 4026 opnieuw installeren met alleen User Mode
@@ -143,6 +143,24 @@ Controle door Claude: in het VACAM-log geen "Skipping Port_851 ... user mode", d
 ## Fase 5 (optioneel): ontwikkelomgeving
 
 Alleen nodig om PLC-broncode te openen of te bouwen (bijvoorbeeld de vacam-simulation-skill met `-ControlProgramSources`): workloads via de package manager, oude PLC-bibliotheken van de share, ESI-bestanden. Zie het deel "TwinCAT development environment installation" op de installatiepagina.
+
+## Verloop 2026-12-01 (fase 1 t/m 3 klaar)
+
+- Fase 1: `tcpkg uninstall all` liet veel achter. Opgeruimd met drie scripts in `C:\Temp` (`twincat-cleanup.ps1`, `-2.ps1`, `-3.ps1`, logs en registerbackups in `C:\Temp\twincat-cleanup-logs`).
+  - XAE Shell gaf fout 1316 ("The specified account already exists"): Windows Installer zocht `C:\Windows\Installer\TcXaeShell.msi`. Opgelost door de MSI uit `C:\ProgramData\Package Cache\{335EF3D6-...}v1.15.0.0\packages\TcXaeShell\` tijdelijk daarheen te kopiëren en `msiexec /x {335EF3D6-AD97-4B20-A640-DEF820D0F8CA}` te draaien.
+  - De Package Manager CLI weigert stil te verwijderen zolang tcpkg nog packages kent: interactief verwijderen en Yes kiezen.
+  - Resten van een oude 4024-installatie: `C:\TwinCAT` met kernel-driver `TcNcObjects`, en 10 Beckhoff-driverpakketten. `C:\TwinCAT\TcProject` bewaard in `C:\Temp\twincat-cleanup-logs\TcProject-backup`.
+- Fase 2: `voortman-tcpkg-bootstrap` heeft de **WatchGuard VPN** nodig (`nexus-upstream.voortman.net` bestaat niet in openbare DNS). `voortman-twincat-remotemanagers` alleen met `--ignore-dependencies`, door een kapotte Git-registratie in Chocolatey (`git` 2.56.0.4 tegen `git.install` 2.47). De CNC-, KinematicL4- en NCI-packages kwamen met hun .UM-varianten mee.
+- Fase 3: de User Mode runtime draait als Windows-service **TcSysSrv** (geen consolevenster) en schrijft `TcRegistry.xml` terug terwijl hij draait. `HeapMemSizeMB` gezet met `C:\Temp\twincat-heapmem.ps1` (service stoppen, aanpassen, starten). De Launcher toont geen Runtime-keuze als alleen User Mode is geïnstalleerd. Lokale feed van `\\vasoftware` overgeslagen (Nexus is genoeg).
+- Resultaat: TwinCAT 4026.26.0, `XarMode: UM`, AmsNetId 192.168.1.62.1.1, trial license in `UmRT_Default\3.1\Target\License`.
+
+## Verloop 2026-12-02 (fase 4 klaar)
+
+- De Launcher meldde eerst dat `NcPrjPath` en `UserPath2` ontbraken: de User Mode runtime leest ze uit `UmRT_Default\3.1\TcRegistry.xml`, niet uit het Windows-register. De Launcher zet ze daar zelf neer; daarna TcSysSrv herstarten.
+- Backups die niet bij de VACAM-versie passen gaven elk een andere configuratiefout, geen TwinCAT-fout: AMADA V631 met 4.34-RC (E27-101 configuration error), regressie-V631 met 4.35-develop (W44-101 interpolation channel, W7-123 Y1 drive not ready, -700 axis not claimed), V630 (4.11-backup) met 4.35-develop (E36-103 roll diameter outfeed, E70-104 S-axis reference run).
+- Geslaagd: dezelfde V630-backup (VACAM_20210779) met `VACAMSetup-4.11.36.4-usermode`: VACAM en VASIM starten, de referentierun loopt zonder problemen. TwinCAT en de PLC (poort 851 op 192.168.1.62.1.1) staan in Run.
+- Les: test de installatie met een backup en setup van dezelfde versie.
+- Gezien in 4.35-develop: VACAM zoekt `UmRT_Default\3.1\Boot\CurrentConfig\` als map (er staan alleen `CurrentConfig.tszip`/`.xml`), dus geen safety-bestanden gekopieerd. Mogelijk een bug.
 
 ## Na afloop
 
