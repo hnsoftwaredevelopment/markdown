@@ -45,6 +45,10 @@
         {
           "type": "note",
           "path": "Development/HNSoftwareDevelopment/Inno Setup Studio/docs/Feature-Checklist.md"
+        },
+        {
+          "type": "note",
+          "path": "Testing/SWMS-11548 VB1050 - Position control doesn't hold correction input - testrapport.md"
         }
       ],
       "navRainbow": {
