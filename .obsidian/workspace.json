@@ -11,10 +11,24 @@
             "id": "6f60a17a48af9d8c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Hobby/Modelbouw/Tips/Woordenlijst.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Woordenlijst"
             }
           }
         ]
@@ -375,8 +389,18 @@
       "cmdr:Omnisearch: Vault search": false
     }
   },
-  "active": "a76ab09dac4b2700",
+  "active": "6f60a17a48af9d8c",
   "lastOpenFiles": [
+    "Hobby/Modelbouw/Verf/Humbrol Conversie Lijst.md",
+    "Hobby/Modelbouw/Schepen/Caldercraft_HMS_Diana.md",
+    "Hobby/Modelbouw/Schepen/Model_ShipWays_Syren.md",
+    "Hobby/Modelbouw/Schepen/Sergal_Vasa.md",
+    "Hobby/Modelbouw/Schepen/Sergal_Sovereign_of_the_seas.md",
+    "Development/Environment/Github/Github Cheat sheet.md",
+    "Development/Environment/Docker/How to publish a Docker image to the repo.md",
+    "Development/Environment/Docker/How to delete an image.md",
+    "Development/Environment/Docker/Windows based containers on docker.md",
+    "Development/HNSoftwareDevelopment/Schrijfstijl/schrijfstijl_herbert.md",
     "Testing/SWMS-11548 VB1050 - Position control doesn't hold correction input - testrapport.md",
     "Testing/TwinCAT 4026 herinstallatie in User Mode - stappenplan.md",
     "Work/Voortman/How to/Handleiding-BT1-VSM-Sync.md",
@@ -413,16 +437,6 @@
     "Development/HNSoftwareDevelopment/Inno Setup Studio/tasks/todo Inno Setup Studio.md",
     "Development/HNSoftwareDevelopment/Object Explorer for MySQL/docs/backlog/E11-Release.md",
     "Development/HNSoftwareDevelopment/Amusing/Mijn.amusing-hengelo.nl/mailroutering.md",
-    "Development/HNSoftwareDevelopment/Object Explorer for MySQL/docs/backlog/Shortcuts.md",
-    "Development/HNSoftwareDevelopment/Object Explorer for MySQL/docs/backlog/E10-Security.md",
-    "Development/HNSoftwareDevelopment/VisualStudioShortcutCheatsheet/README.md",
-    "Development/HNSoftwareDevelopment/VisualStudioShortcutCheatsheet/Handleiding extension bouwen.md",
-    "Development/HNSoftwareDevelopment/VisualStudioShortcutCheatsheet/Haalbaarheid en voorstel v1.md",
-    "Development/HNSoftwareDevelopment/VisualStudioShortcutCheatsheet/CHANGELOG.md",
-    "Development/HNSoftwareDevelopment/Start new extension.md",
-    "Development/HNSoftwareDevelopment/Schrijfstijl/schrijfstijl_herbert.md",
-    "Development/HNSoftwareDevelopment/SVGConverter/THIRD-PARTY-NOTICES.md",
-    "Development/HNSoftwareDevelopment/SVGConverter/README.md",
     "Untitled.canvas",
     "Naamloos.canvas"
   ]

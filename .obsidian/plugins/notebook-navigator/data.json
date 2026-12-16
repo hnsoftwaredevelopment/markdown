@@ -565,11 +565,22 @@
       "folder": true,
       "tag": false,
       "property": false
+    },
+    "Development/HNSoftwareDevelopment/Schrijfstijl/schrijfstijl_herbert.md": {
+      "folder": true,
+      "tag": false,
+      "property": false
     }
   },
-  "fileIcons": {},
-  "fileColors": {},
-  "fileBackgroundColors": {},
+  "fileIcons": {
+    "Development/HNSoftwareDevelopment/Schrijfstijl/schrijfstijl_herbert.md": "emoji:✍️"
+  },
+  "fileColors": {
+    "Development/HNSoftwareDevelopment/Schrijfstijl/schrijfstijl_herbert.md": "#ffffff"
+  },
+  "fileBackgroundColors": {
+    "Development/HNSoftwareDevelopment/Schrijfstijl/schrijfstijl_herbert.md": "#bbe7ee"
+  },
   "folderIcons": {},
   "folderColors": {},
   "folderBackgroundColors": {},

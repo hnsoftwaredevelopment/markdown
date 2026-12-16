@@ -246,26 +246,26 @@ Bij het gijpen wordt de spi gevliegerd met de beide schoten (sheets) totdat de v
 
 ## Deck Hardware - Dekbeslag
 
-| Engels                        | Nederlands                | Nederlandse omschrijving of toelichting                      |
-| ----------------------------- | ------------------------- | ------------------------------------------------------------ |
-| Purchase                      | Vertraging                |                                                              |
-| Block                         | Blok                      |                                                              |
-| Cheek block                   | Schildpadblok             |                                                              |
-| Fiddle block                  | Vioolblok                 |                                                              |
-| Double/triple block           | Dubbel of triple blok     | Blok met 2 of 3 schijven                                     |
-| Cleat                         | Kikker                    |                                                              |
-| Sheave                        | Schijf                    | Onderdeel van een blok                                       |
-| Becket                        | Hondsvot                  |                                                              |
-| (Bow)fairlead                 | Verhaalklamp / Geleideoog |                                                              |
-| Clamcleat                     | V-klem                    |                                                              |
-| Camcleat                      | Curryklem                 |                                                              |
-| Rope clutch / Halyard stopper | Valstopper                |                                                              |
+| Engels                        | Nederlands                | Nederlandse omschrijving of toelichting                                                                     |
+| ----------------------------- | ------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Purchase                      | Aankoop                   |                                                                                                             |
+| Block                         | Blok                      |                                                                                                             |
+| Cheek block                   | Schildpadblok             |                                                                                                             |
+| Fiddle block                  | Vioolblok                 |                                                                                                             |
+| Double/triple block           | Dubbel of triple blok     | Blok met 2 of 3 schijven                                                                                    |
+| Cleat                         | Kikker                    |                                                                                                             |
+| Sheave                        | Schijf                    | Onderdeel van een blok                                                                                      |
+| Becket                        | Hondsvot                  |                                                                                                             |
+| (Bow)fairlead                 | Verhaalklamp / Geleideoog |                                                                                                             |
+| Clamcleat                     | V-klem                    |                                                                                                             |
+| Camcleat                      | Curryklem                 |                                                                                                             |
+| Rope clutch / Halyard stopper | Valstopper                |                                                                                                             |
 | Jammer                        |                           | Vergelijkbaar met een stopper maar de val moet van spanning gelierd worden voordat de jammer los kan laten. |
-| Winch                         | Lier                      |                                                              |
-| Winch handle                  | Lierhandel                |                                                              |
-| Cabintop winch                | Lier op het kajuitdak     |                                                              |
-| Grinder                       | Grinder / Koffiemolen     |                                                              |
-| Backing plate                 | Contraplaat               |                                                              |
+| Winch                         | Lier                      |                                                                                                             |
+| Winch handle                  | Lierhandel                |                                                                                                             |
+| Cabintop winch                | Lier op het kajuitdak     |                                                                                                             |
+| Grinder                       | Grinder / Koffiemolen     |                                                                                                             |
+| Backing plate                 | Contraplaat               |                                                                                                             |
 
 ## Engine - Motor
 
