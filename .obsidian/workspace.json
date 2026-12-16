@@ -116,8 +116,7 @@
               "title": "Notebook Navigator"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
@@ -390,7 +389,7 @@
       "cmdr:Omnisearch: Vault search": false
     }
   },
-  "active": "7c463fa9678b6f70",
+  "active": "efa57b48cf581284",
   "lastOpenFiles": [
     "Testing/TwinCAT 4026 herinstallatie in User Mode - stappenplan.md",
     "Work/Voortman/How to/Handleiding-BT1-VSM-Sync.md",
