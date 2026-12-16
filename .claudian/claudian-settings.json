@@ -7,12 +7,13 @@
   "enableAutoTitleGeneration": true,
   "titleGenerationLocale": "",
   "titleGenerationModel": "",
+  "showTabTitlesByDefault": true,
+  "chatFontScale": 100,
   "excludedTags": [],
   "mediaFolder": "",
   "systemPrompt": "",
   "sharedEnvironmentVariables": "",
   "envSnippets": [],
-  "customContextLimits": {},
   "keyboardNavigation": {
     "scrollUpKey": "w",
     "scrollDownKey": "s",
@@ -35,7 +36,6 @@
       "titleModelEnvironmentType": "",
       "environmentVariables": "",
       "environmentHash": "",
-      "responseStyle": "Default",
       "modelAliases": {},
       "visibleModels": [
         "haiku",
@@ -100,26 +100,30 @@
             "max"
           ]
         }
-      ]
+      ],
+      "installationMethodsByHost": {},
+      "wslDistroOverridesByHost": {},
+      "outputStyle": null,
+      "promptSuggestions": false,
+      "discoveredOutputStyles": []
     },
     "codex": {
       "enabled": true,
       "safeMode": "workspace-write",
-      "cliPath": "",
       "cliPathsByHost": {},
       "modelAliases": {},
       "visibleModels": [],
-      "enableUltraEffort": false,
+      "responseStyle": "pragmatic",
+      "responseVerbosity": "default",
       "reasoningSummary": "detailed",
       "environmentVariables": "",
-      "environmentHash": "runtime-input:v1:ed54f4f5238abeec7f65a5da1e468c9a639e157a7d1c7753b53f54ba1196e8a0",
+      "environmentHash": "runtime-input:v1:caafbce7c574910886e0b571849360bace55385da765694572a34a0e5cdc6160",
       "installationMethodsByHost": {
         "device:341f1f04-17c0-490d-bcbc-8a70dd211807": "native-windows",
         "device:3c4c22f9-96c5-48ef-8fde-bc16058f2c69": "native-windows",
         "device-42a459ff44ca5576bab5d6f6aad1b4a779bd3580527340c8d9ebfb823bff9cb4": "native-windows"
       },
       "wslDistroOverridesByHost": {},
-      "responseStyle": "pragmatic",
       "selectedModels": []
     },
     "opencode": {
@@ -132,10 +136,13 @@
       "preferredThinkingByModel": {},
       "thinkingOptionsByModel": {},
       "visibleModels": [],
-      "selectedModels": []
+      "selectedModels": [],
+      "installationMethodsByHost": {},
+      "wslDistroOverridesByHost": {}
     },
     "pi": {
-      "cliPath": "",
+      "installationMethodsByHost": {},
+      "wslDistroOverridesByHost": {},
       "cliPathsByHost": {},
       "enabled": false,
       "environmentHash": "",
@@ -146,7 +153,8 @@
       "selectedModels": []
     },
     "grok": {
-      "cliPath": "",
+      "installationMethodsByHost": {},
+      "wslDistroOverridesByHost": {},
       "cliPathsByHost": {},
       "enabled": false,
       "environmentHash": "",
@@ -155,6 +163,32 @@
       "preferredReasoningByModel": {},
       "visibleModels": [],
       "selectedModelsByHost": {}
+    },
+    "antigravity": {
+      "cliPathsByHost": {},
+      "enabled": false,
+      "environmentHash": "",
+      "environmentVariables": "",
+      "installationMethodsByHost": {},
+      "modelAliases": {},
+      "preferredReasoningByModel": {},
+      "visibleModels": [],
+      "wslDistroOverridesByHost": {},
+      "selectedModelsByHost": {}
+    },
+    "deepseek": {
+      "installationMethodsByHost": {},
+      "wslDistroOverridesByHost": {},
+      "enabled": false,
+      "codeMode": false,
+      "presetPlugins": "",
+      "cliPathsByHost": {},
+      "environmentVariables": "",
+      "environmentHash": "",
+      "visibleModels": [],
+      "modelAliases": {},
+      "preferredReasoningByModel": {},
+      "selectedModels": []
     }
   },
   "settingsProvider": "claude",
@@ -162,6 +196,7 @@
     "providerId": "claude",
     "model": "haiku"
   },
+  "inlineEditModel": null,
   "savedProviderModel": {
     "claude": "haiku"
   },
@@ -173,21 +208,24 @@
     "claude": "yolo",
     "codex": "yolo"
   },
-  "pendingProviderSessionInvalidations": {},
-  "maxWarmAgentProcesses": 5,
-  "enableAutoScroll": true,
-  "showMessageTimestamps": false,
+  "autoScrollMode": "prompt",
+  "enableFlavorTexts": true,
   "deferMathRenderingDuringStreaming": true,
+  "enableWidgets": true,
+  "pluginRenderedFenceLanguages": [],
   "expandFileEditsByDefault": false,
   "chatViewPlacement": "right-sidebar",
   "enableZenMode": true,
+  "zenModePosition": null,
   "enableDualPane": true,
   "dualPaneSide": "right",
   "restoreTabsOnStartup": true,
+  "allowPluginAPIActions": false,
   "skillsSynced": false,
   "sessionManagerOrganization": "list",
   "sessionManagerSort": "last-updated",
   "sessionAutoArchiveAfter": "off",
+  "sessionAutoArchiveProjectSessions": false,
   "pinnedLinkedContentPaths": [],
   "hiddenCommands": [],
   "thinkingBudget": "off",

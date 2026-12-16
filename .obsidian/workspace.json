@@ -4,31 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "09cc17e6c7690618",
+        "id": "741d963d15a1bf8f",
         "type": "tabs",
         "children": [
           {
-            "id": "7c463fa9678b6f70",
+            "id": "6f60a17a48af9d8c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Testing/SWMS-11548 VB1050 - Position control doesn't hold correction input - testrapport.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "SWMS-11548 VB1050 - Position control doesn't hold correction input - testrapport"
+              "title": "New tab"
             }
           }
         ]
@@ -116,7 +102,8 @@
               "title": "Notebook Navigator"
             }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -350,17 +337,16 @@
                   "activeTabId": "tab-1795169099892-iera7gr"
                 }
               },
-              "icon": "bot",
-              "title": "Claudian"
+              "icon": "lucide-ghost",
+              "title": "claudian-view"
             }
           }
         ],
-        "currentTab": 12
+        "currentTab": 8
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -389,8 +375,9 @@
       "cmdr:Omnisearch: Vault search": false
     }
   },
-  "active": "efa57b48cf581284",
+  "active": "a76ab09dac4b2700",
   "lastOpenFiles": [
+    "Testing/SWMS-11548 VB1050 - Position control doesn't hold correction input - testrapport.md",
     "Testing/TwinCAT 4026 herinstallatie in User Mode - stappenplan.md",
     "Work/Voortman/How to/Handleiding-BT1-VSM-Sync.md",
     "Work/Voortman/How to/Start V623 with old collision model in user-mode runtime.md",
@@ -436,7 +423,6 @@
     "Development/HNSoftwareDevelopment/Schrijfstijl/schrijfstijl_herbert.md",
     "Development/HNSoftwareDevelopment/SVGConverter/THIRD-PARTY-NOTICES.md",
     "Development/HNSoftwareDevelopment/SVGConverter/README.md",
-    "Development/HNSoftwareDevelopment/ResourcePreview/README.md",
     "Untitled.canvas",
     "Naamloos.canvas"
   ]
