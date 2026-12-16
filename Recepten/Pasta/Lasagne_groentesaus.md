@@ -2,7 +2,7 @@ Lasagne_groentesaus
 
 # Lasagne met verstopte groentesaus
 
-![](images/DSC_0051.jpg)
+![](Lasagne_groentesaus-1.png)
 
 | Totale bereidingstijd | 50 minuten |
 | --------------------- | ---------- |

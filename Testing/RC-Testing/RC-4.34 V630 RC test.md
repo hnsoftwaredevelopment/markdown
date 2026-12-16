@@ -139,6 +139,8 @@ Eenmalige verschiltests: 8
 
 Created 2026-12-09 after approval: tests 3669844 to 3669857, set 1035589 `RC Automated - V630` (8 instances, RT-01 three times) and set 1035590 `RC 4.34 differences - V630` (8 instances).
 
+Updated 2026-12-16 after approval: RT-01 (3669845) now has 24 steps with PLC-checkable expected results (definition `_data\RC-4.34\pt-update-RT-01.json`, script `_tools\pt-update-test.ps1`). Removed: Xd axis (not on the V630-MK2), Go to lubrication position, Send changer out for tool change, separate message bar step (now in the description for every step). Take over position (Y, Z) stays as a manual step. Parameter DU on instances 26762690/91/92 must be set in the PractiTest UI: the API cannot set instance parameters.
+
 ## Pilot on the VM (2026-12-10)
 
 RT-00 (test 3669844) run by Claude Code inside the Hyper-V VM `vacam-debug-reproduce-machine` (1920x1080, plugin vacam-simulation 0.29.4), same RC build 4.34.0-RC.2612091231 and same backup, no TwinCAT, no VASIM.
