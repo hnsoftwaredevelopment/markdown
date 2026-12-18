@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Recepten/Pasta/Lasagne_groentesaus.md",
+                "file": "Testing/Ticket-Testing/SWMS-11919 Scribing issues.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Lasagne_groentesaus"
+              "title": "SWMS-11919 Scribing issues"
             }
           }
         ]
@@ -389,8 +389,10 @@
       "cmdr:Omnisearch: Vault search": false
     }
   },
-  "active": "a76ab09dac4b2700",
+  "active": "6f60a17a48af9d8c",
   "lastOpenFiles": [
+    "Recepten/Pasta/Lasagne_groentesaus.md",
+    "Work/Voortman/How to/Bestanden uitwisselen tussen VM en laptop.md",
     "Testing/RC-Testing/_tools/pt-update-test.ps1",
     "Testing/RC-Testing/_data/RC-4.34/pt-update-RT-01.json",
     "Testing/Ticket-Testing",
@@ -428,7 +430,6 @@
     "Testing/Ticket-Testing/QMS 820/QMS 820 Testplan-1.354d91281a13",
     "Testing/Ticket-Testing/QMS 820/QMS 820 Testplan-1.78eb268cc9ab",
     "Testing/TestPlans/QMS 820/QMS 820 Testwerkwijze.md.tmp.34244.afb97f67d57a",
-    "Testing/TestPlans/QMS 820/QMS 820 Testplan.md.tmp.34244.87a58d12c36c",
     "Development/HNSoftwareDevelopment/Modelbouwer/Statusanalyse 2026-11-23.md",
     "Development/HNSoftwareDevelopment/Modelbouwer/DataView RowFilter Syntax [C ].md",
     "Development/HNSoftwareDevelopment/Modelbouwer/Category database.md",
@@ -436,7 +437,6 @@
     "Testing/BT1-2291 Detected material is teleported to a high x position.md",
     "Development/HNSoftwareDevelopment/Amusing/Mijn.amusing-hengelo.nl/Todo mijn,amusing-hengelo.nl.md",
     "Testing/TestPlans/CNCI-23 Auto config G-code interface.md",
-    "Development/HNSoftwareDevelopment/Inno Setup Studio/tasks/todo Inno Setup Studio.md",
     "Untitled.canvas",
     "Naamloos.canvas"
   ]
