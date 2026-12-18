@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Work/Voortman/How to/Bestanden uitwisselen tussen VM en laptop.md",
+                "file": "Work/Voortman/Tester Specs review.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,10 +28,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Bestanden uitwisselen tussen VM en laptop"
+              "title": "Tester Specs review"
             }
           }
-        ]
+        ],
+        "stacked": true
       }
     ],
     "direction": "vertical"
@@ -391,9 +392,10 @@
   },
   "active": "6f60a17a48af9d8c",
   "lastOpenFiles": [
+    "Work/Voortman/How to/Bestanden uitwisselen tussen VM en laptop.md",
+    "Work/Voortman/Tester Specs review.md",
     "Testing/Ticket-Testing/SWMS-11919 Scribing issues.md",
     "Recepten/Pasta/Lasagne_groentesaus.md",
-    "Work/Voortman/How to/Bestanden uitwisselen tussen VM en laptop.md",
     "Testing/RC-Testing/_tools/pt-update-test.ps1",
     "Testing/RC-Testing/_data/RC-4.34/pt-update-RT-01.json",
     "Testing/Ticket-Testing",
@@ -436,7 +438,6 @@
     "Development/HNSoftwareDevelopment/Modelbouwer/Category database.md",
     "Development/HNSoftwareDevelopment/Modelbouwer/Aanmaken tabellen met inhoud.md",
     "Testing/BT1-2291 Detected material is teleported to a high x position.md",
-    "Development/HNSoftwareDevelopment/Amusing/Mijn.amusing-hengelo.nl/Todo mijn,amusing-hengelo.nl.md",
     "Untitled.canvas",
     "Naamloos.canvas"
   ]
