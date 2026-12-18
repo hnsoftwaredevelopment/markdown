@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Testing/Ticket-Testing/SWMS-11919 Scribing issues.md",
+                "file": "Work/Voortman/How to/Bestanden uitwisselen tussen VM en laptop.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "SWMS-11919 Scribing issues"
+              "title": "Bestanden uitwisselen tussen VM en laptop"
             }
           }
         ]
@@ -391,6 +391,7 @@
   },
   "active": "6f60a17a48af9d8c",
   "lastOpenFiles": [
+    "Testing/Ticket-Testing/SWMS-11919 Scribing issues.md",
     "Recepten/Pasta/Lasagne_groentesaus.md",
     "Work/Voortman/How to/Bestanden uitwisselen tussen VM en laptop.md",
     "Testing/RC-Testing/_tools/pt-update-test.ps1",
@@ -436,7 +437,6 @@
     "Development/HNSoftwareDevelopment/Modelbouwer/Aanmaken tabellen met inhoud.md",
     "Testing/BT1-2291 Detected material is teleported to a high x position.md",
     "Development/HNSoftwareDevelopment/Amusing/Mijn.amusing-hengelo.nl/Todo mijn,amusing-hengelo.nl.md",
-    "Testing/TestPlans/CNCI-23 Auto config G-code interface.md",
     "Untitled.canvas",
     "Naamloos.canvas"
   ]

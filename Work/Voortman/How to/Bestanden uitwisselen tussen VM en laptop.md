@@ -21,6 +21,20 @@ Niets in te stellen op host of VM, het gaat via het vmconnect-dialoog:
 4. **More...** > vink **Drives** aan (of alleen C:).
 5. **Save my settings for future connections** en Connect.
 
+### Session-instellingen later aanpassen
+
+Na "Save my settings" verschijnt het dialoog niet meer. Aanpassen (andere drives, clipboard uit, audio) gaat via PowerShell op de laptop, als administrator:
+
+```powershell
+vmconnect.exe localhost "vacam-debug-reproduce-machine" /edit
+```
+
+Dat opent het dialoog met **Display** en **Local Resources**. Sluit eerst een open VM-venster.
+
+Niet via Hyper-V Manager: de optie **Edit Session Settings...** in het rechtermuisknopmenu staat er wel, maar opent bij mij het gewone **Settings**-scherm (hardware), zonder Local Resources.
+
+### Gebruik
+
 In de VM staat de laptop-C: dan onder `\\tsclient\C`, bijvoorbeeld:
 
 ```
