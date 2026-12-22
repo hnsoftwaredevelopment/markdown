@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Work/Voortman/Tester Specs review.md",
+                "file": "Development/HNSoftwareDevelopment/Modelbouwer/Ontwikkellaptop inrichten.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Tester Specs review"
+              "title": "Ontwikkellaptop inrichten"
             }
           }
         ],
@@ -390,10 +390,13 @@
       "cmdr:Omnisearch: Vault search": false
     }
   },
-  "active": "a76ab09dac4b2700",
+  "active": "6f60a17a48af9d8c",
   "lastOpenFiles": [
-    "Work/Voortman/How to/Bestanden uitwisselen tussen VM en laptop.md",
+    "Testing/Ticket-Testing/BT1-2476 Auto config G-code - V.E. variables (structs, list generator, load, channel pointer).md",
+    "Testing/Ticket-Testing/BT1-2476 Auto config G-code - V.E. variables (structs, list generator, load, channel pointer).md.tmp.11068.55301252ae33",
+    "Development/HNSoftwareDevelopment/Modelbouwer/Syncfusion upgrade 32.1 naar 35.2.md",
     "Work/Voortman/Tester Specs review.md",
+    "Work/Voortman/How to/Bestanden uitwisselen tussen VM en laptop.md",
     "Testing/Ticket-Testing/SWMS-11919 Scribing issues.md",
     "Recepten/Pasta/Lasagne_groentesaus.md",
     "Testing/RC-Testing/_tools/pt-update-test.ps1",
@@ -432,12 +435,9 @@
     "Testing/Ticket-Testing/QMS 820/QMS 820 Testplan-1.28ad0825d719",
     "Testing/Ticket-Testing/QMS 820/QMS 820 Testplan-1.354d91281a13",
     "Testing/Ticket-Testing/QMS 820/QMS 820 Testplan-1.78eb268cc9ab",
-    "Testing/TestPlans/QMS 820/QMS 820 Testwerkwijze.md.tmp.34244.afb97f67d57a",
     "Development/HNSoftwareDevelopment/Modelbouwer/Statusanalyse 2026-11-23.md",
     "Development/HNSoftwareDevelopment/Modelbouwer/DataView RowFilter Syntax [C ].md",
     "Development/HNSoftwareDevelopment/Modelbouwer/Category database.md",
-    "Development/HNSoftwareDevelopment/Modelbouwer/Aanmaken tabellen met inhoud.md",
-    "Testing/BT1-2291 Detected material is teleported to a high x position.md",
     "Untitled.canvas",
     "Naamloos.canvas"
   ]
