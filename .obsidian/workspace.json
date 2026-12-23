@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Development/HNSoftwareDevelopment/Modelbouwer/Ontwikkellaptop inrichten.md",
+                "file": "Testing/Ticket-Testing/SWMS-11781 A thin strip bends during drilling (EN).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Ontwikkellaptop inrichten"
+              "title": "SWMS-11781 A thin strip bends during drilling (EN)"
             }
           }
         ],
@@ -390,10 +390,13 @@
       "cmdr:Omnisearch: Vault search": false
     }
   },
-  "active": "a76ab09dac4b2700",
+  "active": "6f60a17a48af9d8c",
   "lastOpenFiles": [
-    "Testing/Ticket-Testing/Ontwikkellaptop inrichten-1.d039b919b7dd",
     "Testing/Ticket-Testing/BT1-2476 Auto config G-code - V.E. variables (structs, list generator, load, channel pointer).md",
+    "Testing/Ticket-Testing/SWMS-11781 A thin strip bends during drilling (EN).md",
+    "Testing/Ticket-Testing/SWMS-11781 A thin strip bends during drilling.md",
+    "Development/HNSoftwareDevelopment/Modelbouwer/Ontwikkellaptop inrichten.md",
+    "Testing/Ticket-Testing/Ontwikkellaptop inrichten-1.d039b919b7dd",
     "Testing/Ticket-Testing/BT1-2476 Auto config G-code - V.E. variables (structs, list generator, load, channel pointer).md.tmp.11068.55301252ae33",
     "Development/HNSoftwareDevelopment/Modelbouwer/Syncfusion upgrade 32.1 naar 35.2.md",
     "Work/Voortman/Tester Specs review.md",
@@ -435,9 +438,6 @@
     "Testing/Ticket-Testing/QMS 820/QMS 820 Testplan-1.f8dece3c0981",
     "Testing/Ticket-Testing/QMS 820/QMS 820 Testplan-1.28ad0825d719",
     "Testing/Ticket-Testing/QMS 820/QMS 820 Testplan-1.354d91281a13",
-    "Testing/Ticket-Testing/QMS 820/QMS 820 Testplan-1.78eb268cc9ab",
-    "Development/HNSoftwareDevelopment/Modelbouwer/Statusanalyse 2026-11-23.md",
-    "Development/HNSoftwareDevelopment/Modelbouwer/DataView RowFilter Syntax [C ].md",
     "Untitled.canvas",
     "Naamloos.canvas"
   ]
